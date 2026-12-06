@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VănFlow — Học tập &amp; Giảng dạy Ngữ văn THPT trực quan</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="public-header">
+    <div class="public-header-inner">
+      <a href="index.html" class="row-wrap" style="text-decoration:none">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span>
+          <strong class="brand-title">VănFlow</strong>
+          <span class="brand-subtitle">Ngữ văn THPT • Modern Literary Editorial</span>
+        </span>
+      </a>
+      <nav class="row-wrap" aria-label="Điều hướng khách">
+        <a href="pages/visitor-preview.html" class="btn btn-ghost btn-sm">Khám phá bản đồ mẫu</a>
+        <button type="button" class="btn btn-outline btn-sm" id="home-theme-btn">Đổi Sáng/Tối</button>
+        <a href="pages/login.html" class="btn btn-outline btn-sm">Đăng nhập</a>
+        <a href="pages/register.html" class="btn btn-primary btn-sm">Đăng ký miễn phí</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="public-container stack-lg">
+    <section class="hero-editorial">
+      <div>
+        <span class="badge badge-gold">BTL-08 • CSE122 • Nguyên mẫu Ngữ văn THPT</span>
+        <h1>Đọc hiểu văn học bằng tư duy sơ đồ, lập dàn ý kéo-thả &amp; chấm Rubric</h1>
+        <p class="text-muted" style="font-size:1.05rem">
+          VănFlow kết nối liền mạch quy trình giữa Giáo viên – Học sinh – Quản trị viên: từ đọc phân đoạn kèm bản đồ nhân vật SVG, lập dàn ý đối chiếu dẫn chứng, luyện Quiz có phân tích đến chấm bài theo Rubric 4 tiêu chí.
+        </p>
+        <div class="row-wrap mt-4">
+          <a href="pages/visitor-preview.html" class="btn btn-primary btn-lg">Trải nghiệm Bản đồ SVG mẫu</a>
+          <a href="pages/login.html" class="btn btn-secondary btn-lg">Đăng nhập Demo 3 vai trò</a>
+        </div>
+      </div>
+      <div class="hero-preview-card stack-md">
+        <div class="row-between">
+          <strong>4 điểm nhấn chuyên sâu</strong>
+          <span class="badge badge-active">Sẵn sàng chạy ngay</span>
+        </div>
+        <div class="stack-sm text-sm">
+          <div>1. <strong>Bản đồ tác phẩm SVG:</strong> 4 loại nút, đường nối quan hệ, biểu đồ tâm lý &amp; đọc tập trung.</div>
+          <div>2. <strong>Cây dàn ý kéo-thả:</strong> Chèn trực tiếp từ Ngân hàng dẫn chứng + AI-1 gợi ý.</div>
+          <div>3. <strong>Quiz ôn tập thông minh:</strong> Giải thích ngay sau từng câu &amp; biểu đồ theo nhóm kiến thức.</div>
+          <div>4. <strong>Phòng viết &amp; Chấm Rubric:</strong> Bộ đếm từ, 4 tiêu chí chấm + AI-2 kiểm tra diễn đạt.</div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="home-works-title" class="stack-md">
+      <div class="row-between">
+        <div>
+          <h2 id="home-works-title" style="font-size:1.75rem">Thư viện tác phẩm Ngữ văn THPT</h2>
+          <p class="text-sm text-muted">Dữ liệu đồng bộ trực tiếp từ kho học liệu VănFlow.</p>
+        </div>
+        <div class="row-wrap">
+          <input type="search" id="home-search" class="form-control" style="width:220px" placeholder="Tìm tác phẩm, tác giả...">
+          <select id="home-genre" class="form-select" style="width:auto" aria-label="Lọc theo thể loại">
+            <option value="all">Tất cả thể loại</option>
+          </select>
+        </div>
+      </div>
+      <div id="home-works-grid"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer" style="max-width:1240px;margin:0 auto">
+    <span>VănFlow — Bài tập lớn học phần Phát triển Ứng dụng Web cơ bản (CSE122)</span>
+    <span>HTML5 • CSS3 Tokens • Vanilla JS ES6+</span>
+  </footer>
+
+  <script src="assets/data/seed-data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/modules/home.js"></script>
+</body>
+</html>

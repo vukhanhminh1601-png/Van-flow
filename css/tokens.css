@@ -1,0 +1,154 @@
+/* ==========================================================================
+   VănFlow Design System — Tokens & Dark Mode (Modern Literary Editorial)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&display=swap');
+
+:root {
+  /* Palette — Light Mode (Giấy kem ấm & Mực than) */
+  --color-bg-primary: #FAF7F2;
+  --color-bg-card: #FFFFFF;
+  --color-bg-secondary: #F2ECE1;
+  --color-bg-elevated: #FFFDF9;
+  --color-bg-hover: #EAE2D3;
+
+  --color-text-primary: #1E242B;
+  --color-text-secondary: #5A626A;
+  --color-text-muted: #6E767E;
+  --color-text-inverse: #FAF7F2;
+
+  --color-border: #E4DDD0;
+  --color-border-strong: #CEC4B2;
+
+  /* Brand & Accents */
+  --color-accent-primary: #2B5B5E;       /* Xanh mực */
+  --color-accent-primary-hover: #214749;
+  --color-accent-primary-soft: rgba(43, 91, 94, 0.10);
+
+  --color-accent-crimson: #B44332;       /* Đỏ son bút chấm */
+  --color-accent-crimson-hover: #933426;
+  --color-accent-crimson-soft: rgba(180, 67, 50, 0.10);
+
+  --color-accent-gold: #C88A2E;          /* Vàng đồng */
+  --color-accent-gold-soft: rgba(200, 138, 46, 0.14);
+
+  /* Semantic Status Colors (WCAG AA contrast compliant) */
+  --color-success: #246A46;
+  --color-success-bg: #E6F3EC;
+  --color-warning: #94620D;
+  --color-warning-bg: #FDF3DF;
+  --color-danger: #B4322B;
+  --color-danger-bg: #FCECEB;
+  --color-info: #255D7A;
+  --color-info-bg: #E8F2F7;
+  --color-neutral: #545C64;
+  --color-neutral-bg: #EDEAE3;
+
+  /* SVG Node Palette */
+  --node-character: #2B5B5E;
+  --node-event: #C88A2E;
+  --node-conflict: #B44332;
+  --node-symbol: #5B4B8A;
+
+  /* Typography */
+  --font-serif: 'Newsreader', 'Merriweather', Georgia, serif;
+  --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Reading Preferences (controlled by settings.html) */
+  --reading-font-size: 17px;
+  --reading-line-height: 1.75;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.625rem;
+  --text-3xl: 2.125rem;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(30, 36, 43, 0.05);
+  --shadow-sm: 0 2px 6px rgba(30, 36, 43, 0.06);
+  --shadow-md: 0 8px 24px rgba(30, 36, 43, 0.08);
+  --shadow-lg: 0 16px 40px rgba(30, 36, 43, 0.14);
+
+  /* Layout */
+  --sidebar-width: 264px;
+  --topbar-height: 64px;
+  --focus-ring: 0 0 0 3px rgba(43, 91, 94, 0.35);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 240ms ease;
+}
+
+/* ==========================================================================
+   Dark Mode ([data-theme="dark"]) — Đọc đêm êm mắt, đạt chuẩn WCAG AA
+   ========================================================================== */
+[data-theme="dark"] {
+  --color-bg-primary: #14181D;
+  --color-bg-card: #1C2229;
+  --color-bg-secondary: #242B34;
+  --color-bg-elevated: #222931;
+  --color-bg-hover: #2B333D;
+
+  --color-text-primary: #F1ECE3;
+  --color-text-secondary: #B9C0C8;
+  --color-text-muted: #9AA2AC;
+  --color-text-inverse: #14181D;
+
+  --color-border: #2E3742;
+  --color-border-strong: #434E5C;
+
+  --color-accent-primary: #5AA3A7;
+  --color-accent-primary-hover: #72B7BB;
+  --color-accent-primary-soft: rgba(90, 163, 167, 0.16);
+
+  --color-accent-crimson: #E06D5B;
+  --color-accent-crimson-hover: #EC8271;
+  --color-accent-crimson-soft: rgba(224, 109, 91, 0.16);
+
+  --color-accent-gold: #E4A84A;
+  --color-accent-gold-soft: rgba(228, 168, 74, 0.16);
+
+  --color-success: #58B884;
+  --color-success-bg: rgba(88, 184, 132, 0.16);
+  --color-warning: #E4AD4D;
+  --color-warning-bg: rgba(228, 173, 77, 0.16);
+  --color-danger: #EB736B;
+  --color-danger-bg: rgba(235, 115, 107, 0.16);
+  --color-info: #6CB4D9;
+  --color-info-bg: rgba(108, 180, 217, 0.16);
+  --color-neutral: #B0B7BF;
+  --color-neutral-bg: rgba(176, 183, 191, 0.14);
+
+  --node-character: #5AA3A7;
+  --node-event: #E4A84A;
+  --node-conflict: #E06D5B;
+  --node-symbol: #9D8CD6;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.55);
+  --focus-ring: 0 0 0 3px rgba(90, 163, 167, 0.45);
+}

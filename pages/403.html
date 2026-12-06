@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>403 — Không có quyền truy cập | VănFlow</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <main class="error-page">
+    <section class="error-card" aria-labelledby="err-403-title">
+      <div class="error-code">403</div>
+      <h1 id="err-403-title" style="font-size: 1.75rem;">Bạn không có quyền truy cập trang này</h1>
+      <p class="text-sm text-muted mt-2" id="err-403-detail">
+        Tài khoản hiện tại không thuộc nhóm vai trò được phép mở khu vực này.
+      </p>
+      <div class="row-wrap mt-4" style="justify-content: center;">
+        <a id="err-403-home" href="../index.html" class="btn btn-primary">Về trang chính của tôi</a>
+        <a href="login.html" class="btn btn-outline">Đăng nhập tài khoản khác</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/data/seed-data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/ui.js"></script>
+  <script>
+    (function () {
+      VanFlow.UI.applySavedPreferences();
+      VanFlow.UI.initDemoBar();
+      const params = new URLSearchParams(window.location.search);
+      const current = params.get('current') || VanFlow.Auth.getRole();
+      const required = params.get('required');
+      const detail = document.getElementById('err-403-detail');
+      if (detail) {
+        detail.textContent =
+          'Vai trò hiện tại của bạn là "' +
+          VanFlow.Auth.getRoleLabel(current) +
+          '"' +
+          (required ? ', trong khi trang yêu cầu quyền: ' + required + '.' : '.');
+      }
+      const homeLink = document.getElementById('err-403-home');
+      if (homeLink) {
+        homeLink.href = VanFlow.Auth.getDashboardUrl(VanFlow.Auth.getRole());
+      }
+    })();
+  </script>
+</body>
+</html>

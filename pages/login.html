@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập — VănFlow</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="auth-editorial-panel" aria-label="Giới thiệu VănFlow">
+      <div>
+        <a href="../index.html" class="btn btn-sm btn-outline" style="color:#FAF7F2;border-color:rgba(250,247,242,0.35);">
+          ← Về trang chủ Khách
+        </a>
+        <div class="mt-4" style="margin-top: 2.5rem;">
+          <span class="badge badge-gold">Ngữ văn THPT • CSE122</span>
+          <h1 style="font-size: 2.4rem; margin-top: 1rem;">VănFlow</h1>
+          <p style="font-size: 1.05rem; opacity: 0.9; max-width: 440px; margin-top: 0.75rem;">
+            Không gian đọc hiểu trực quan bằng bản đồ tác phẩm SVG, lập dàn ý phân cấp và chấm bài theo Rubric 4 tiêu chí.
+          </p>
+        </div>
+      </div>
+
+      <div class="auth-quote-box">
+        “Văn học giúp người học nhận ra chiều sâu số phận con người và nuôi dưỡng năng lực thấu cảm trước cuộc đời.”
+        <div class="text-xs mt-2" style="opacity: 0.8; font-style: normal;">— Chuyên đề Ngữ văn THPT Hiện đại</div>
+      </div>
+    </section>
+
+    <section class="auth-form-panel" aria-label="Biểu mẫu đăng nhập">
+      <div class="auth-card">
+        <div class="mb-4">
+          <h2 style="font-size: 1.75rem;">Đăng nhập hệ thống</h2>
+          <p class="text-sm text-muted mt-2">Nhập tài khoản của bạn hoặc chọn nhanh một vai trò demo bên dưới.</p>
+        </div>
+
+        <div id="login-alert" class="hidden" role="alert"></div>
+
+        <form id="login-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="email">Email <span class="required-mark">*</span></label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="vd: hs.minhanh@vanflow.edu.vn" autocomplete="email" required>
+            <div class="form-error" aria-live="polite"></div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="password">Mật khẩu <span class="required-mark">*</span></label>
+            <div class="input-with-action">
+              <input type="password" id="password" name="password" class="form-control" placeholder="Nhập mật khẩu" autocomplete="current-password" required>
+              <button type="button" class="input-action-btn" id="toggle-password-btn" aria-label="Hiện hoặc ẩn mật khẩu">Hiện</button>
+            </div>
+            <div class="form-error" aria-live="polite"></div>
+          </div>
+
+          <div class="row-between mb-4">
+            <a href="forgot-password.html" class="text-sm">Quên mật khẩu?</a>
+            <a href="register.html" class="text-sm">Đăng ký tài khoản mới</a>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Đăng nhập</button>
+        </form>
+
+        <div class="mt-4" style="border-top: 1px solid var(--color-border); padding-top: 1rem;">
+          <div class="text-xs text-muted" style="font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">
+            Chọn nhanh tài khoản Demo (1 nhấp)
+          </div>
+          <div class="demo-quick-grid">
+            <button type="button" class="btn btn-secondary btn-sm" data-quick-role="student">Học sinh</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-quick-role="teacher">Giáo viên</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-quick-role="admin">Admin</button>
+          </div>
+          <div class="text-xs text-muted mt-2">
+            Mật khẩu mẫu: HS <code>Student@123</code> • GV <code>Teacher@123</code> • Admin <code>Admin@123</code>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/data/seed-data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/validator.js"></script>
+  <script src="../js/modules/login.js"></script>
+</body>
+</html>

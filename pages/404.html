@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Không tìm thấy trang | VănFlow</title>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <main class="error-page">
+    <section class="error-card" aria-labelledby="err-404-title">
+      <div class="error-code">404</div>
+      <h1 id="err-404-title" style="font-size: 1.75rem;">Không tìm thấy trang yêu cầu</h1>
+      <p class="text-sm text-muted mt-2">
+        Liên kết bạn truy cập có thể đã thay đổi hoặc tác phẩm không còn tồn tại trong hệ thống.
+      </p>
+      <div class="row-wrap mt-4" style="justify-content: center;">
+        <a id="err-404-home" href="../index.html" class="btn btn-primary">Về trang chính</a>
+        <button type="button" class="btn btn-secondary" onclick="window.history.back()">Quay lại trang trước</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/data/seed-data.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/ui.js"></script>
+  <script>
+    (function () {
+      VanFlow.UI.applySavedPreferences();
+      VanFlow.UI.initDemoBar();
+      const homeLink = document.getElementById('err-404-home');
+      if (homeLink) {
+        homeLink.href = VanFlow.Auth.getDashboardUrl(VanFlow.Auth.getRole());
+      }
+    })();
+  </script>
+</body>
+</html>
